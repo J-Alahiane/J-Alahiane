@@ -22,13 +22,13 @@
 </h2>
 
 ```yaml
-name:      Jihad Mohamed Alahiane
-role:      Cybersecurity Engineering Student @ ENSA Kénitra
-focus:     [SOC, Detection Engineering, OT/ICS Security, GRC]
-graduating: July 2027
-location:  Morocco 🇲🇦
-looking_for: "End-of-studies SOC internship (PFE) · 2027 · Rabat / Casablanca"
-languages: [Arabic, French, English]
+name:     Jihad Mohamed Alahiane
+role:     Cybersecurity Engineering Student @ ENSA Kénitra
+focus:    [SOC, Detection Engineering, OT/ICS, GRC]
+grad:     July 2027
+location: Morocco 🇲🇦
+seeking:  SOC PFE internship · 2027 · Rabat / Casablanca
+speaks:   [Arabic, French, English]
 ```
 
 <!-- ───────────── PROJECTS ───────────── -->
