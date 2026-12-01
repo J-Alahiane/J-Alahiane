@@ -1,39 +1,128 @@
-### Hi, I'm Jihad 👋
+<!-- ───────────── HEADER ───────────── -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:7B2FF7,100:F72585&height=230&section=header&text=Jihad%20Mohamed%20Alahiane&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=SOC%20%E2%80%A2%20Detection%20Engineering%20%E2%80%A2%20GRC&descAlignY=56&descSize=20" width="100%" alt="header"/>
+</p>
 
-Cybersecurity engineering student at **ENSA Kénitra** (graduating July 2027).
-I build blue-team labs that turn raw logs into alerts someone can act on, and I work the governance side too: ISO/IEC 27001, NIST CSF.
+<p align="center">
+  <a href="https://j-alahiane.github.io">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00B4D8&center=true&vCenter=true&width=700&lines=Blue+Teamer+in+the+making;Turning+raw+logs+into+actionable+alerts;Splunk+%E2%80%A2+Wazuh+%E2%80%A2+Suricata+%E2%80%A2+MITRE+ATT%26CK;Defending+OT%2FICS+networks;ISO+27001+%E2%80%A2+NIST+CSF+2.0;Open+to+a+SOC+PFE+internship+in+2027" alt="Typing SVG"/>
+  </a>
+</p>
 
-**Open to:** an end-of-studies SOC internship (PFE) from 2027 · Rabat or Casablanca
+<p align="center">
+  <a href="https://j-alahiane.github.io"><img src="https://img.shields.io/badge/Portfolio-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/jihad-mohamed-alahiane"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:jihadalahiane99@gmail.com"><img src="https://img.shields.io/badge/Email-F72585?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=J-Alahiane&color=7B2FF7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
+</p>
 
-&nbsp;
+<!-- ───────────── ABOUT ───────────── -->
+<h2>
+  <img src="https://img.shields.io/badge/-%F0%9F%9B%A1%EF%B8%8F%20About%20me-7B2FF7?style=for-the-badge" alt="About me"/>
+</h2>
 
-#### What I've built
+```yaml
+name:      Jihad Mohamed Alahiane
+role:      Cybersecurity Engineering Student @ ENSA Kénitra
+focus:     [SOC, Detection Engineering, OT/ICS Security, GRC]
+graduating: July 2027
+location:  Morocco 🇲🇦
+looking_for: "End-of-studies SOC internship (PFE) · 2027 · Rabat / Casablanca"
+languages: [Arabic, French, English]
+```
 
-- **[Intelligent SOC](https://github.com/J-Alahiane/intelligent-soc)**: WAF + IDS events correlated into one Splunk alert, mapped to MITRE ATT&CK, triaged by AI.<br>
-  <sub>Splunk · Suricata · ModSecurity · n8n</sub>
-- **[GRFICSv3 Blue Team](https://github.com/J-Alahiane/grfics-blueteam)**: defending a simulated chemical plant with Modbus-aware detection and default-deny segmentation. 10/10 validation tests passed.<br>
-  <sub>Wazuh · Suricata · Modbus/TCP · pfSense · NIST CSF 2.0</sub>
-- **[Secure static hosting on AWS](https://j-alahiane.github.io/projects.html#aws)**: site served only through CloudFront, S3 origin kept private.<br>
-  <sub>S3 · CloudFront · OAC · IAM</sub>
-- **ISO/IEC 27001:2022 ISMS**: gap analysis, Annex A assessment and Statement of Applicability for a fictional organization.<br>
-  <sub>ISO 27001 · ISO 27005 · ISO 31000</sub>
+<!-- ───────────── PROJECTS ───────────── -->
+<h2>
+  <img src="https://img.shields.io/badge/-%F0%9F%9A%80%20Featured%20projects-00B4D8?style=for-the-badge" alt="Featured projects"/>
+</h2>
 
-#### Where I've worked
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/J-Alahiane/intelligent-soc">Intelligent SOC</a></h3>
+      WAF + IDS events correlated into one Splunk alert, mapped to MITRE ATT&CK and triaged by AI.<br><br>
+      <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Suricata-EF7C00?style=flat-square"/>
+      <img src="https://img.shields.io/badge/ModSecurity-555555?style=flat-square"/>
+      <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏭 <a href="https://github.com/J-Alahiane/grfics-blueteam">GRFICSv3 Blue Team</a></h3>
+      Defending a simulated chemical plant: Modbus-aware detection, default-deny segmentation, <b>10/10</b> validation tests passed.<br><br>
+      <img src="https://img.shields.io/badge/Wazuh-3B8EEA?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Modbus%2FTCP-6D4C41?style=flat-square"/>
+      <img src="https://img.shields.io/badge/pfSense-212121?style=flat-square&logo=pfsense&logoColor=white"/>
+      <img src="https://img.shields.io/badge/NIST%20CSF%202.0-2E5C8A?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☁️ <a href="https://j-alahiane.github.io/projects.html#aws">Secure Hosting on AWS</a></h3>
+      Static site served only through CloudFront, with the S3 origin kept private via OAC.<br><br>
+      <img src="https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white"/>
+      <img src="https://img.shields.io/badge/CloudFront-8C4FFF?style=flat-square&logo=amazonwebservices&logoColor=white"/>
+      <img src="https://img.shields.io/badge/IAM-DD344C?style=flat-square&logo=amazonwebservices&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📋 ISO/IEC 27001:2022 ISMS</h3>
+      Gap analysis, Annex A assessment and Statement of Applicability for a fictional organization.<br><br>
+      <img src="https://img.shields.io/badge/ISO%2027001-1F4E79?style=flat-square"/>
+      <img src="https://img.shields.io/badge/ISO%2027005-1F4E79?style=flat-square"/>
+      <img src="https://img.shields.io/badge/ISO%2031000-1F4E79?style=flat-square"/>
+    </td>
+  </tr>
+</table>
 
-- **DXC Technology**, SOC team · Assistant Engineer Intern · 2026: built and tuned Splunk correlation alerts, ATT&CK mapping, monitoring dashboard
-- **ONDA**, SITA office · Technical Intern · 2025: FortiGate firewalls, IPsec VPN, EVE-NG simulations
-- **CRIS Cybersecurity Club**, ENSA Kénitra · President · 2025–26: workshops and CTF competitions
+<!-- ───────────── EXPERIENCE ───────────── -->
+<h2>
+  <img src="https://img.shields.io/badge/-%F0%9F%92%BC%20Experience-F72585?style=for-the-badge" alt="Experience"/>
+</h2>
 
-#### Toolbox
+| | Where | Role | When |
+|:-:|---|---|:-:|
+| 🔵 | **DXC Technology** · Rabat, SOC team | Assistant Engineer Intern: Splunk correlation alerts, ATT&CK mapping, SOC dashboard | 2026 |
+| 🟣 | **ONDA** · SITA office, Marrakech | Technical Intern: FortiGate, IPsec VPN, EVE-NG simulations | 2025 |
+| 🔴 | **CRIS Cybersecurity Club** · ENSA Kénitra | President: workshops, events, CTF competitions | 2025–26 |
 
-<sub>
-<b>Detection</b> Splunk · Wazuh · Suricata · ModSecurity · MITRE ATT&CK · TheHive<br>
-<b>Network</b> Palo Alto · FortiGate · pfSense · Cisco · IPsec VPN<br>
-<b>GRC</b> ISO 27001 · ISO 27005 · NIST CSF 2.0<br>
-<b>OT & Cloud</b> Modbus · OpenPLC · AWS · Azure<br>
-<b>Certs</b> Cisco CCNA 1–3 (NetAcad)
-</sub>
+<!-- ───────────── SKILLS ───────────── -->
+<h2>
+  <img src="https://img.shields.io/badge/-%F0%9F%A7%B0%20Toolbox-7B2FF7?style=for-the-badge" alt="Toolbox"/>
+</h2>
 
-&nbsp;
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,py,bash,powershell,docker,aws,azure,git,github&perline=10" alt="skills"/>
+</p>
 
-[Portfolio](https://j-alahiane.github.io) · [LinkedIn](https://www.linkedin.com/in/jihad-mohamed-alahiane) · [Email](mailto:jihadalahiane99@gmail.com)
+<p align="center">
+  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Wazuh-3B8EEA?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Suricata-EF7C00?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-C8102E?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/TheHive-F3B200?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+  <br>
+  <img src="https://img.shields.io/badge/Palo%20Alto-FA582D?style=for-the-badge&logo=paloaltonetworks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ISO%2027001-1F4E79?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/NIST%20CSF-2E5C8A?style=for-the-badge"/>
+</p>
+
+<p align="center">
+  🎓 <b>Cisco Networking Academy</b>: CCNA 1 · CCNA 2 · CCNA 3
+</p>
+
+<!-- ───────────── STATS ───────────── -->
+<h2>
+  <img src="https://img.shields.io/badge/-%F0%9F%93%88%20GitHub%20activity-00B4D8?style=for-the-badge" alt="GitHub activity"/>
+</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=J-Alahiane&theme=tokyonight&hide_border=true&ring=F72585&fire=F72585&currStreakLabel=00B4D8&sideLabels=7B2FF7" alt="GitHub streak"/>
+</p>
+
+<!-- ───────────── FOOTER ───────────── -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F72585,50:7B2FF7,100:00B4D8&height=120&section=footer&animation=twinkling" width="100%" alt="footer"/>
+</p>
