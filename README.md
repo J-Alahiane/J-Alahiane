@@ -9,13 +9,13 @@ I build blue-team labs that turn raw logs into alerts someone can act on, and I 
 
 #### What I've built
 
-- **[Intelligent SOC](https://github.com/J-Alahiane/intelligent-soc)**: WAF + IDS events correlated into one Splunk alert, mapped to MITRE ATT&CK, triaged by AI.
+- **[Intelligent SOC](https://github.com/J-Alahiane/intelligent-soc)**: WAF + IDS events correlated into one Splunk alert, mapped to MITRE ATT&CK, triaged by AI.<br>
   <sub>Splunk · Suricata · ModSecurity · n8n</sub>
-- **[GRFICSv3 Blue Team](https://github.com/J-Alahiane/grfics-blueteam)**: defending a simulated chemical plant with Modbus-aware detection and default-deny segmentation. 10/10 validation tests passed.
+- **[GRFICSv3 Blue Team](https://github.com/J-Alahiane/grfics-blueteam)**: defending a simulated chemical plant with Modbus-aware detection and default-deny segmentation. 10/10 validation tests passed.<br>
   <sub>Wazuh · Suricata · Modbus/TCP · pfSense · NIST CSF 2.0</sub>
-- **[Secure static hosting on AWS](https://j-alahiane.github.io/projects.html#aws)**: site served only through CloudFront, S3 origin kept private.
+- **[Secure static hosting on AWS](https://j-alahiane.github.io/projects.html#aws)**: site served only through CloudFront, S3 origin kept private.<br>
   <sub>S3 · CloudFront · OAC · IAM</sub>
-- **ISO/IEC 27001:2022 ISMS**: gap analysis, Annex A assessment and Statement of Applicability for a fictional organization.
+- **ISO/IEC 27001:2022 ISMS**: gap analysis, Annex A assessment and Statement of Applicability for a fictional organization.<br>
   <sub>ISO 27001 · ISO 27005 · ISO 31000</sub>
 
 #### Where I've worked
