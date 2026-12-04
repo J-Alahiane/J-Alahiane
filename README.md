@@ -119,16 +119,6 @@ speaks:   [Arabic, French, English]
 </h2>
 
 <p align="center">
-  <a href="https://github.com/J-Alahiane"><img src="https://ghchart.rshah.org/2E8B57/J-Alahiane" width="100%" alt="GitHub contribution graph of J-Alahiane over the last year"/></a>
-</p>
-
-| Repository | Role | What is in it |
-|---|---|---|
-| [Intelligent SOC](https://github.com/J-Alahiane/intelligent-soc) | My engineering PFA | WAF and IDS events correlated in Splunk, AI-assisted triage, human-approved ATT&amp;CK mapping, 22 documented tests. |
-| [GRFICSv3 Blue Team](https://github.com/J-Alahiane/grfics-blueteam) | Team of five | Wazuh collection, seven Modbus signatures in Suricata, default-deny firewall, 10/10 validation tests passed. |
-| [Portfolio and profile](https://github.com/J-Alahiane/J-Alahiane.github.io) | My own site | Plain HTML, CSS and JavaScript on GitHub Pages. |
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=J-Alahiane&theme=tokyonight&hide_border=true&ring=F72585&fire=F72585&currStreakLabel=00B4D8&sideLabels=7B2FF7" alt="GitHub streak"/>
 </p>
 
