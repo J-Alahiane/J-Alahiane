@@ -57,6 +57,22 @@ speaks:   [Arabic, French, English]
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3>📋 <a href="https://github.com/J-Alahiane/iso27001-isms-atlas">ISO/IEC 27001:2022 ISMS</a></h3>
+      From a flat, password-only network to an 18-month certification plan for an invented consulting firm: 20 assets, 14 weaknesses, 10 findings.<br><br>
+      <img src="https://img.shields.io/badge/ISO%2027001-1F4E79?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Annex%20A-1F4E79?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Gap%20analysis-1F4E79?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧭 <a href="https://github.com/J-Alahiane/soc-platform-audit">SOC Platform Audit</a></h3>
+      My SOC lab scored with the SOC-CMM maturity model: about <b>2.0 / 5</b>, with a roadmap of about 15 working days to reach 2.9.<br><br>
+      <img src="https://img.shields.io/badge/SOC--CMM-1F4E79?style=flat-square"/>
+      <img src="https://img.shields.io/badge/ISO%2027001-1F4E79?style=flat-square"/>
+      <img src="https://img.shields.io/badge/NIST%20CSF%202.0-2E5C8A?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>☁️ <a href="https://j-alahiane.github.io/projects.html#aws">Secure Hosting on AWS</a></h3>
       Static site served only through CloudFront, with the S3 origin kept private via OAC.<br><br>
       <img src="https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white"/>
@@ -64,11 +80,9 @@ speaks:   [Arabic, French, English]
       <img src="https://img.shields.io/badge/IAM-DD344C?style=flat-square&logo=amazonwebservices&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
-      <h3>📋 ISO/IEC 27001:2022 ISMS</h3>
-      Gap analysis, Annex A assessment and Statement of Applicability for a fictional organization.<br><br>
-      <img src="https://img.shields.io/badge/ISO%2027001-1F4E79?style=flat-square"/>
-      <img src="https://img.shields.io/badge/ISO%2027005-1F4E79?style=flat-square"/>
-      <img src="https://img.shields.io/badge/ISO%2031000-1F4E79?style=flat-square"/>
+      <h3>🗺️ <a href="https://j-alahiane.github.io/projects.html">All projects, with architecture maps</a></h3>
+      Eleven projects across SOC, GRC, network, ICS/OT and cloud, seven of them with a map of how the pieces fit together.<br><br>
+      <img src="https://img.shields.io/badge/Portfolio-00B4D8?style=flat-square"/>
     </td>
   </tr>
 </table>
