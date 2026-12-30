@@ -80,8 +80,17 @@ speaks:   [Arabic, French, English]
       <img src="https://img.shields.io/badge/IAM-DD344C?style=flat-square&logo=amazonwebservices&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
+      <h3>⛓️ <a href="https://github.com/J-Alahiane/blocksec-lab">BlockSec Lab</a></h3>
+      My own four-node blockchain, attacked eight ways with and without its defences: <b>4 blocked, 4 limited</b>, 64 of 64 expected verdicts.<br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Proof%20of%20work-C77F72?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>🗺️ <a href="https://j-alahiane.github.io/projects.html">All projects, with architecture maps</a></h3>
-      Eleven projects across SOC, GRC, network, ICS/OT and cloud, seven of them with a map of how the pieces fit together.<br><br>
+      Twelve projects across SOC, GRC, network, ICS/OT, cloud and blockchain, eight of them with a map of how the pieces fit together.<br><br>
       <img src="https://img.shields.io/badge/Portfolio-00B4D8?style=flat-square"/>
     </td>
   </tr>
